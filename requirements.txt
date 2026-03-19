@@ -1,0 +1,40 @@
+# 企業微信機器人依賴
+# ====================
+
+# Web 框架
+Flask==2.3.3
+Werkzeug==2.3.7
+
+# 加密相關（用於消息解密）
+pycryptodome==3.18.0
+
+# HTTP 請求
+requests==2.31.0
+
+# 環境變量管理
+python-dotenv==1.0.0
+
+# 日誌增強
+colorlog==6.7.0
+
+# 異步任務（預留）
+# celery==5.3.1
+# redis==4.6.0
+
+# 數據庫（預留）
+# SQLAlchemy==2.0.20
+# PyMySQL==1.1.0
+
+# 開發和調試
+pytest==7.4.0
+pytest-cov==4.1.0
+black==23.7.0
+flake8==6.1.0
+
+# 生產環境
+gunicorn==21.2.0
+gevent==23.7.0
+
+# 監控和日誌（預留）
+# prometheus-client==0.17.1
+# sentry-sdk==1.28.1
